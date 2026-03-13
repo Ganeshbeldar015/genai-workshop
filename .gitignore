@@ -1,0 +1,16 @@
+# Virtual environment
+genai_env/
+venv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
